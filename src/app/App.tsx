@@ -1,15 +1,5 @@
-import { RouterProvider } from 'react-router';
-import { router } from './routes';
-import { OrganizationProvider } from './contexts/OrganizationContext';
-import { Toaster } from './components/ui/sonner';
+import { PushConsolePage } from "../push-console/index";
 
-function App() {
-  return (
-    <OrganizationProvider>
-      <RouterProvider router={router} />
-      <Toaster theme="dark" position="bottom-right" richColors />
-    </OrganizationProvider>
-  );
+export default function App() {
+  return <PushConsolePage />;
 }
-
-export default App;
